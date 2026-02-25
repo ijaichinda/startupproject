@@ -1,0 +1,267 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: grid;
+    background: #74C69D;
+    /* height: 90px; */
+}
+
+.nav {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /* border: 1px solid white; */
+    margin: 2% 10%;
+    /* position: stretch; */
+
+}
+.logo {
+    display: grid;
+    align-self: center;
+}
+
+.navbar {
+    display: grid;
+    /* grid-template-columns: repeat(4, 1fr); */
+}
+.navbar ul {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    text-decoration: none;
+    list-style-type: none;
+    font-size: 20px;
+    place-content: center;
+
+
+}
+.navbar a {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    text-decoration: none;
+    color: #FFFFFF;
+}
+
+.topbody {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 7%;
+    margin: 3% 10%;
+    /* border: 1px solid white; */
+
+}
+
+.top1 {
+    /* display: grid; */
+    /* text-align: start; */
+    color:#FFFFFF;
+}
+
+.top1 button {
+    background-color: #FFFFFF;
+    color: #000000;
+    width: 170px;
+    height: 48px;
+    border: none;
+    place-self: end;
+}
+.top2 {
+    display: grid;
+    grid-column: span 2;
+}
+
+.sect1 {
+    display: grid;
+}
+
+.sect-div-1 {
+    display: grid;
+    place-self: center;
+    text-align: center;
+}
+
+#partners {
+    color: #74C69D;
+    margin: 20% 0 0;
+}
+.sect-div-1 h2 {
+    font-family: Crimson Text;
+    margin: 9% 0 9%;
+
+}
+
+#p2 {
+    font-family: sans-serif;
+    margin-top: -2%;
+}
+
+.sect-div-2 {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    margin: 3% 10%;
+    /* border: 1px solid green; */
+    align-self: center;
+    gap: 140px;
+
+}
+
+.sect-div-2 img {
+    width: 102px;
+    height: 42px;
+}
+
+.sec3 {
+    display: grid;
+    /* margin: 3% 10%; */
+
+}
+
+.sect3-1 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin: 3% 10%;
+    /* border: 1px solid green; */
+    /* gap: 90px; */
+
+}
+
+.sect3-1-1 {
+    display: grid;
+    grid-column: span 2;
+}
+
+.sect3-1-1 img {
+    height: 300px;
+    /* width: 500px; */
+}
+
+#sec3-1p {
+    width: 500px;
+}
+.sec3-1-2 h2 {
+    font-size: 40px;
+}
+
+.sec3-1-2 button {
+    width: 150px;
+    height: 40px;
+    background-color: #212529;
+    border: none;
+    color: #FFFFFF;
+    font-size: 15px;
+}
+
+.sect4 {
+    display: grid;
+}
+
+.sec4-1 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin: 3% 10%;
+
+}
+
+.sec4-1-2 {
+    display: grid;
+    grid-column: span 2;
+}
+
+.sec4-1-1 {
+    width: 450px;
+    /* padding: 50px; */
+}
+
+.sec4-1-1 h2 {
+    font-size: 40px;
+}
+
+#sec4-1-p {
+    width: 500px;
+}
+
+.sec4-1-1 button {
+    width: 150px;
+    height: 40px;
+    background-color: #212529;
+    border: none;
+    color: #FFFFFF;
+    font-size: 15px;
+}
+
+.sec4-1-2 img {
+    height: 300px;
+     width: 700px; 
+} 
+
+.sec-5 {
+    display: grid;
+}
+.sect-div-5 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    margin: 3% 10%;
+    align-self: center;
+
+}
+
+.talent {
+    background-color: #FFFFFF;
+    width: 240px;
+    height: 250px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
+    display: grid;
+    place-self: center;
+}
+.talent img {
+    display: grid;
+    justify-self: center;
+    width: 140px;
+    
+}
+
+.talent h3 {
+    /* margin: 1px; */
+    padding: 0 30px;
+
+}
+.talent p {
+    margin: -20px 0;
+    padding: 0 30px;
+}
+
+
+.footer {
+    display: grid;
+    background-color: #74C69D;
+    height: 80px;
+    margin-top: 70px;
+}
+
+.footer-1 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-self: center;
+    /* border: 1px solid white; */
+    margin: 0 10%;
+    color: white;
+
+}
+
+.footer-icon {
+    /* margin: 20px 0; */
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    /* align-self: center; */
+    place-self: start;
+    padding: 10px 0;
+}
+.footer-text {
+    display: grid;
+    place-self: end;
+}
